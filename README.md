@@ -1,16 +1,46 @@
-## Hi there 👋
+# Oi 👋, eu sou Lucas Ferreira
 
-<!--
-**LucasDEVfn/LucasDevfn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Estudante e Desenvolvedor Front-end**  
+🇧🇷 São Luís, Maranhão, Brasil  
 
-Here are some ideas to get you started:
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS) na Anhanguera**.  
+Crio projetos com **HTML, CSS, JavaScript e Next.js**.  
+Também estudo **Node.js** para conhecer back-end.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 O que eu faço
+
+- 🏗️ Desenvolvimento de interfaces web com **HTML, CSS e Next.js**  
+- ⚡ Criação de sites e aplicações **responsivas e interativas**  
+- 🧩 Prática de **boas práticas de código e organização de projetos**  
+- 🔐 Estudo de **fundamentos de back-end com Node.js**  
+- 🎓 Aprendizado contínuo em programação e **tecnologias web**
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+
+### Backend (em estudo)
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+
+---
+
+## 🌐 Onde me encontrar
+
+<p align="left">
+  <a href="https://github.com/LucasDEVfn">
+    <img src="https://img.shields.io/badge/GitHub-LucasDEVfn-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/lucas-ferreira-dos-santos-912879263/">
+    <img src="https://img.shields.io/badge/LinkedIn-Lucas%20Ferreira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
