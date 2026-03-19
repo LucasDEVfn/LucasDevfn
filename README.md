@@ -44,3 +44,12 @@ Também estudo **Node.js** para conhecer back-end.
     <img src="https://img.shields.io/badge/LinkedIn-Lucas%20Ferreira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasDEVfn&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasDEVfn&layout=compact&theme=tokyonight" />
+</p>
