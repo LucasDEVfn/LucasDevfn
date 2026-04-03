@@ -31,3 +31,6 @@ Meu primeiro contato com programação foi de forma autônoma, criando mapas e p
 - Aprendizado contínuo em desenvolvimento web
 
 ---
+
+![gifLucasDev](https://github.com/user-attachments/assets/809dfbca-55db-4658-807e-b13bc51b519d)
+
